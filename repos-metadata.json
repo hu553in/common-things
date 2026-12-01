@@ -213,6 +213,11 @@
       "telegram-bot"
     ]
   },
+  "no-sleep": {
+    "description": "macOS menu bar alarm with wake-up checks and a local MCP server for managing alarms",
+    "homepage": null,
+    "topics": ["alarm-clock", "appkit", "macos", "mcp-server", "menu-bar", "rust"]
+  },
   "obsidian-main": {
     "description": "Personal Obsidian vault",
     "homepage": null,
