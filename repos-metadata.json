@@ -1,4 +1,9 @@
 {
+  "agentplace-test-task": {
+    "description": "Agentplace take-home demo for coffee stock and order status",
+    "homepage": "https://6uvsm6qallqv.run.agentplace.io",
+    "topics": ["agentplace", "ai-agents", "cloudflare-workers", "hono", "rest-api", "typescript"]
+  },
   "ascii-profile-card": {
     "description": "GitHub Action that generates Neofetch-style SVG profile cards with daily ASCII art and GitHub stats",
     "homepage": "https://github.com/marketplace/actions/ascii-profile-card",
